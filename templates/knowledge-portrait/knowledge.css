@@ -1,0 +1,21 @@
+.canvas.knowledge{--paper:#fbfdff;--ink:#102d44;--blue:#075778;--soft:#dceaf1;--hot:#9c421f;--white:#fff}
+.knowledge .texture{background:radial-gradient(ellipse at 90% 18%,#e8f4f9,transparent 50%);opacity:.66}
+.knowledge .portrait{box-shadow:0 13px 30px #123b582b}
+.knowledge .visual{top:167px}
+.knowledge .knowledge-open{top:145px}
+.knowledge .knowledge-board h1{margin-bottom:65px}
+.knowledge .knowledge-close h1{margin-bottom:36px}
+.knowledge .tile,.knowledge .field,.knowledge .station,.knowledge .gate{border-radius:15px}
+.knowledge .receipt .metric b{font-size:107px}
+.knowledge .lenses{margin-top:30px}
+.knowledge .lens{border:2px solid var(--soft)}
+.knowledge .gates .callout{margin-top:15px}
+.knowledge .scope .reticle{display:none}
+.step-tree{position:relative;height:665px;color:var(--blue)}
+.step-tree svg{position:absolute;top:0;left:0}
+.tree-root{position:absolute;top:0;left:0;width:252px;height:74px;display:grid;place-items:center;border-radius:17px;background:var(--blue);color:#fff;font-size:42px;font-weight:850}
+.tree-row{position:absolute;left:310px;right:0}
+.tree-card{min-height:108px;display:flex;flex-direction:column;justify-content:center;padding:14px 27px;border:2px solid var(--soft);border-radius:17px;background:#fff}
+.tree-card b{font-size:47px;color:var(--ink)}
+.tree-card small{font-size:28px;margin:5px 0 0}
+.tree-detail{position:absolute;top:112px;left:25px;color:var(--blue);font-size:28px;font-weight:700}

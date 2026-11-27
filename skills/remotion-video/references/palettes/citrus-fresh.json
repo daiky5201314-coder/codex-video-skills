@@ -1,0 +1,17 @@
+{
+  "name": "柑橘鲜果(citrus-fresh)",
+  "source": "果汁/食品品牌网站配色(明黄橙渐变+莓果红+鲜果绿)",
+  "mood": "活力/新鲜/食品/明快",
+  "isDark": false,
+  "flat": false,
+  "bg": "radial-gradient(ellipse at 50% 30%, #f7c04a, #ef8a2e)",
+  "fg": "#3a2415",
+  "fgDim": "rgba(58,36,21,.62)",
+  "fgFaint": "rgba(58,36,21,.12)",
+  "accent1": "#d94f3d",
+  "accent2": "#7ba332",
+  "accent3": "#e8721c",
+  "card": "#fffaf0",
+  "font": "\"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+  "illustrationAccents": ["#a8321f", "#d94f3d", "#e8721c", "#f7c04a", "#7ba332", "#fff0cf"]
+}

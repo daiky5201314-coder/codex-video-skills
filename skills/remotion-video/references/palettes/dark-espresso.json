@@ -1,0 +1,17 @@
+{
+  "name": "深咖啡(dark-espresso)",
+  "source": "咖啡品牌网站配色(深棕+暖金)",
+  "mood": "醇厚/高级感/夜晚/戏剧性",
+  "isDark": true,
+  "flat": false,
+  "bg": "radial-gradient(ellipse at 50% 40%, #241c15, #0f0b08)",
+  "fg": "#f3ead9",
+  "fgDim": "rgba(243,234,217,.62)",
+  "fgFaint": "rgba(243,234,217,.12)",
+  "accent1": "#d4a24e",
+  "accent2": "#b8622f",
+  "accent3": "#4a3222",
+  "card": "#2a2019",
+  "font": "\"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+  "illustrationAccents": ["#1a120c", "#4a3222", "#8a5a30", "#b8622f", "#d4a24e", "#f0dcb0"]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "原木家具(warm-furniture)",
+  "source": "家具与装饰品牌网站配色(暖米白+鼠尾草绿+木色)",
+  "mood": "温暖/自然/手作/克制/家居",
+  "isDark": false,
+  "flat": false,
+  "bg": "radial-gradient(ellipse at 50% 40%, #f2ecdf, #e6dcc3)",
+  "fg": "#2e2a22",
+  "fgDim": "rgba(46,42,34,.62)",
+  "fgFaint": "rgba(46,42,34,.12)",
+  "accent1": "#a97c50",
+  "accent2": "#7e9070",
+  "accent3": "#5c6b4f",
+  "card": "#faf6ec",
+  "font": "\"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+  "illustrationAccents": ["#4a3a26", "#a97c50", "#d1ab7e", "#5c6b4f", "#7e9070", "#e6dcc3"]
+}

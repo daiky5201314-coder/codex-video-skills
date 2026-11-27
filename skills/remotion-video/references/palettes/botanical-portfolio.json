@@ -1,0 +1,17 @@
+{
+  "name": "植物系作品集(botanical-portfolio)",
+  "source": "设计师个人作品集网站配色(暖白+深橄榄绿+赤陶)",
+  "mood": "自然/植物/温柔/专业/手写体点缀",
+  "isDark": false,
+  "flat": false,
+  "bg": "radial-gradient(ellipse at 50% 40%, #f7f1e6, #ede2cd)",
+  "fg": "#2b2e22",
+  "fgDim": "rgba(43,46,34,.62)",
+  "fgFaint": "rgba(43,46,34,.12)",
+  "accent1": "#b5673f",
+  "accent2": "#4a5738",
+  "accent3": "#7c8f5e",
+  "card": "#fbf7ee",
+  "font": "\"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+  "illustrationAccents": ["#2f3a22", "#4a5738", "#7c8f5e", "#a8b98a", "#b5673f", "#e6d3b3"]
+}

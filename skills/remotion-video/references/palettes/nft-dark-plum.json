@@ -1,0 +1,17 @@
+{
+  "name": "暗紫NFT面板(nft-dark-plum)",
+  "source": "NFT 交易平台仪表盘配色(深紫底+淡紫+暖金)",
+  "mood": "科技感/暗色/NFT/3D潮玩",
+  "isDark": true,
+  "flat": false,
+  "bg": "#2a2436",
+  "fg": "#f0eef5",
+  "fgDim": "rgba(240,238,245,.62)",
+  "fgFaint": "rgba(240,238,245,.12)",
+  "accent1": "#8b7fd6",
+  "accent2": "#e8c468",
+  "accent3": "#6b5d8a",
+  "card": "#352d45",
+  "font": "\"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+  "illustrationAccents": ["#1d1828", "#352d45", "#6b5d8a", "#8b7fd6", "#b9aeee", "#e8c468"]
+}

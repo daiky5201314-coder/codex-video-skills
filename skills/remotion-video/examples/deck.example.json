@@ -1,0 +1,107 @@
+{
+  "meta": {
+    "title": "示例:字幕 → 成片",
+    "fps": 30,
+    "width": 1080,
+    "height": 1920,
+    "durationSec": 46,
+    "theme": {
+      "isDark": false,
+      "flat": true,
+      "bg": "#f5f1e8",
+      "fg": "rgba(24,28,34,.92)",
+      "fgDim": "rgba(24,28,34,.55)",
+      "fgFaint": "rgba(24,28,34,.10)",
+      "accent1": "#d1622a",
+      "accent2": "#2f7d5f",
+      "accent3": "#1f4d6b",
+      "card": "#ffffff",
+      "font": "\"Microsoft YaHei\", \"PingFang SC\", \"Noto Sans SC\", \"Source Han Sans SC\", sans-serif",
+      "danger": "#b8433f"
+    }
+  },
+  "scenes": [
+    {
+      "type": "title",
+      "startSec": 0.0,
+      "endSec": 3.2,
+      "props": {
+        "title": "字幕{直接}变画面",
+        "subtitle": "remotion-video 示例片"
+      }
+    },
+    {
+      "type": "statement",
+      "startSec": 3.2,
+      "endSec": 8.6,
+      "props": {
+        "label": "问题在哪",
+        "text": "画面得[[一帧帧手做]]",
+        "icon": "clock",
+        "sub": "字幕早就有了,画面还在等",
+        "subAtSec": 6.2
+      }
+    },
+    {
+      "type": "countup",
+      "startSec": 8.6,
+      "endSec": 13.4,
+      "props": {
+        "label": "一条五分钟的片子",
+        "value": 5,
+        "suffix": "分钟",
+        "tail": "画面磨掉[[一整个下午]]"
+      }
+    },
+    {
+      "type": "compare",
+      "startSec": 13.4,
+      "endSec": 18.9,
+      "props": {
+        "title": "瓶颈不在创意",
+        "items": [
+          { "name": "想创意", "tag": "不难", "icon": "lightbulb", "atSec": 13.4 },
+          { "name": "对时间轴", "tag": "最耗人", "win": true, "icon": "clock", "atSec": 15.6 }
+        ],
+        "result": "省下来的是[[对齐]]的时间",
+        "resultAtSec": 17.2
+      }
+    },
+    {
+      "type": "statement",
+      "startSec": 18.9,
+      "endSec": 23.5,
+      "props": {
+        "label": "解法",
+        "text": "时间戳[[就是]]时间轴",
+        "icon": "route"
+      }
+    },
+    {
+      "type": "steps",
+      "startSec": 23.5,
+      "endSec": 36.4,
+      "props": {
+        "title": "三步走",
+        "steps": [
+          { "label": "解析字幕", "note": "带时间的句子", "icon": "file-text", "atSec": 23.5 },
+          { "label": "合成画面点", "note": "一屏一事", "icon": "layers", "atSec": 27.8 },
+          { "label": "选场景填词", "note": "只写关键词", "state": "ok", "atSec": 32.1 }
+        ]
+      }
+    },
+    {
+      "type": "bullets",
+      "startSec": 36.4,
+      "endSec": 46.0,
+      "props": {
+        "title": "出来是什么",
+        "ordered": true,
+        "items": [
+          { "text": "时长[[严格等于]]口播", "sub": "不用手动对齐", "atSec": 36.4 },
+          { "text": "拖到轨道 0 秒", "sub": "跟真人自动同步", "atSec": 41.0 }
+        ]
+      }
+    }
+  ]
+}

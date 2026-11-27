@@ -1,0 +1,4 @@
+interface:
+  display_name: "语义动画设计师"
+  short_description: "把口播中的关键观点转成对齐原声的本地 MG 动画"
+  default_prompt: "使用 $semantic-motion-graphics，根据我的口播内容设计并合成语义动画。"

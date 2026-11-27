@@ -1,0 +1,17 @@
+{
+  "name": "生态扁平信息图(eco-flat-infographic)",
+  "source": "扁平城市天际线插画 + ECO 信息图模板配色(暖白底+叶绿+藏青棕),扁平矢量风格,规避渐变banding问题",
+  "mood": "清新/环保/信息图/扁平矢量/白天",
+  "isDark": false,
+  "flat": true,
+  "bg": "#f2efe4",
+  "fg": "#2f3b28",
+  "fgDim": "rgba(47,59,40,.62)",
+  "fgFaint": "rgba(47,59,40,.12)",
+  "accent1": "#5f8a3f",
+  "accent2": "#3f8a8a",
+  "accent3": "#8a6d3f",
+  "card": "#ffffff",
+  "font": "\"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+  "illustrationAccents": ["#2f4a2a", "#5f8a3f", "#9cbf5a", "#3f8a8a", "#8a6d3f", "#e0cf9a"]
+}

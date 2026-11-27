@@ -1,0 +1,17 @@
+{
+  "name": "疗愈系咖啡馆(wellness-earthtone)",
+  "source": "生活方式社区咖啡馆网站配色(暖米+森林绿+赤陶色块)",
+  "mood": "疗愈/社群/慢生活/大地色块",
+  "isDark": false,
+  "flat": false,
+  "bg": "radial-gradient(ellipse at 50% 40%, #ede3d1, #ddd0b8)",
+  "fg": "#2b2620",
+  "fgDim": "rgba(43,38,32,.62)",
+  "fgFaint": "rgba(43,38,32,.12)",
+  "accent1": "#a15a3a",
+  "accent2": "#3a4a35",
+  "accent3": "#6b7a5a",
+  "card": "#f5efe2",
+  "font": "\"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+  "illustrationAccents": ["#3a4a35", "#6b7a5a", "#9aa886", "#a15a3a", "#d18e63", "#f5efe2"]
+}

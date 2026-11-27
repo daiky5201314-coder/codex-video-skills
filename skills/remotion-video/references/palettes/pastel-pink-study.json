@@ -1,0 +1,17 @@
+{
+  "name": "粉紫少女学习App(pastel-pink-study)",
+  "source": "学习类 App 界面配色,二次元插画+UI 混排(浅粉底+紫粉+暖黄星)",
+  "mood": "少女/治愈/二次元/学习/温暖",
+  "isDark": false,
+  "flat": false,
+  "bg": "#fdf1f5",
+  "fg": "#4a3550",
+  "fgDim": "rgba(74,53,80,.62)",
+  "fgFaint": "rgba(74,53,80,.12)",
+  "accent1": "#c98fd6",
+  "accent2": "#f2a6c4",
+  "accent3": "#f6d34a",
+  "card": "#ffffff",
+  "font": "\"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+  "illustrationAccents": ["#6d4a80", "#a86bc0", "#c98fd6", "#f2a6c4", "#fbcfe0", "#f6d34a"]
+}

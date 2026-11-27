@@ -1,0 +1,17 @@
+{
+  "name": "深林高级感(forest-luxe)",
+  "source": "家居/室内设计网站配色(深森林绿满版底+暖米卡片)",
+  "mood": "高级感/深邃/家居/夜晚氛围",
+  "isDark": true,
+  "flat": false,
+  "bg": "radial-gradient(ellipse at 50% 40%, #2f3d29, #1c2417)",
+  "fg": "#f2ecd8",
+  "fgDim": "rgba(242,236,216,.62)",
+  "fgFaint": "rgba(242,236,216,.12)",
+  "accent1": "#c98a4b",
+  "accent2": "#8a9b6e",
+  "accent3": "#6b4a30",
+  "card": "#3d4d35",
+  "font": "\"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+  "illustrationAccents": ["#1c2417", "#3d4d35", "#6f8557", "#8a9b6e", "#c98a4b", "#efe2c2"]
+}

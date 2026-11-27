@@ -1,0 +1,17 @@
+{
+  "name": "薰衣草作品集(lavender-portfolio)",
+  "source": "设计师个人作品集网站配色(紫色系)",
+  "mood": "优雅/柔和/创意/女性化/精致",
+  "isDark": false,
+  "flat": false,
+  "bg": "radial-gradient(ellipse at 50% 40%, #f7f2ea, #ede3d6)",
+  "fg": "#2a2438",
+  "fgDim": "rgba(42,36,56,.62)",
+  "fgFaint": "rgba(42,36,56,.12)",
+  "accent1": "#9d8dc9",
+  "accent2": "#e9a67d",
+  "accent3": "#6f5da3",
+  "card": "#faf7f3",
+  "font": "\"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+  "illustrationAccents": ["#4a3d78", "#6f5da3", "#9d8dc9", "#c8bde6", "#e9a67d", "#f7ece2"]
+}

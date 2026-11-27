@@ -1,0 +1,4 @@
+interface:
+  display_name: "车辆卡点自动剪辑"
+  short_description: "为摩托车、汽车及其他车辆素材生成节奏精准的卡点成片"
+  default_prompt: "Use $vehicle-beat-autoedit to turn my motorcycle or vehicle footage and music into a beat-synced, verified edit."

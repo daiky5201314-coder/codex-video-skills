@@ -1,0 +1,4 @@
+interface:
+  display_name: "旅行 Vlog 自动剪辑"
+  short_description: "把旅行素材剪成叙事连贯、声音自然且字幕贴合的完整成片"
+  default_prompt: "Use $travel-vlog-autoedit to turn my local travel footage and music into a polished, verified vlog."

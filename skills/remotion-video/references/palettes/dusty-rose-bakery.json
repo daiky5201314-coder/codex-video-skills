@@ -1,0 +1,17 @@
+{
+  "name": "灰粉甜点(dusty-rose-bakery)",
+  "source": "甜点/咖啡品牌网站配色(灰粉玫瑰+米白+巧克力棕)",
+  "mood": "柔美/甜品/复古/女性向",
+  "isDark": false,
+  "flat": false,
+  "bg": "radial-gradient(ellipse at 50% 40%, #d9c0b0, #c7a696)",
+  "fg": "#3d2b22",
+  "fgDim": "rgba(61,43,34,.62)",
+  "fgFaint": "rgba(61,43,34,.12)",
+  "accent1": "#c98a72",
+  "accent2": "#8a5a42",
+  "accent3": "#d4a8b8",
+  "card": "#f3e6d8",
+  "font": "\"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+  "illustrationAccents": ["#5c3a2c", "#8a5a42", "#c98a72", "#e0b3a0", "#d4a8b8", "#f3e6d8"]
+}

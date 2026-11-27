@@ -1,0 +1,17 @@
+{
+  "name": "二次元游戏角色展示(anime-game-showcase)",
+  "source": "二次元游戏角色粉丝站页面配色(浅紫白底+蓝紫+暖金)",
+  "mood": "二次元/游戏/角色展示/梦幻精致",
+  "isDark": false,
+  "flat": false,
+  "bg": "#f3f0fa",
+  "fg": "#2b2b3a",
+  "fgDim": "rgba(43,43,58,.62)",
+  "fgFaint": "rgba(43,43,58,.12)",
+  "accent1": "#5b6dc4",
+  "accent2": "#c9a86a",
+  "accent3": "#8b93d6",
+  "card": "#ffffff",
+  "font": "\"Microsoft YaHei\", \"PingFang SC\", sans-serif",
+  "illustrationAccents": ["#3a4790", "#5b6dc4", "#8b93d6", "#b9c0ea", "#c9a86a", "#f0e6d2"]
+}

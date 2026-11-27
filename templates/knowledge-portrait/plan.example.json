@@ -1,0 +1,88 @@
+{
+  "meta": {
+    "fps": 30,
+    "duration": 12,
+    "frames": 360,
+    "brand": "知识讲解"
+  },
+  "chapters": [
+    {
+      "at": 0,
+      "label": "开场"
+    },
+    {
+      "at": 3,
+      "label": "示例分流"
+    },
+    {
+      "at": 10,
+      "label": "总结"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "open",
+      "type": "Scope",
+      "start": 0,
+      "end": 3,
+      "props": {
+        "headline": "一个问题，多个去向",
+        "elements": [
+          {
+            "at": 1,
+            "text": "示例",
+            "hint": "替换为当前口播"
+          }
+        ]
+      }
+    },
+    {
+      "id": "diagram",
+      "type": "Fork",
+      "start": 3,
+      "end": 10,
+      "props": {
+        "headline": "同一个起点",
+        "elements": [
+          {
+            "at": 4,
+            "text": "路径一",
+            "hint": "示例"
+          },
+          {
+            "at": 6,
+            "text": "路径二",
+            "hint": "示例"
+          },
+          {
+            "at": 8,
+            "text": "路径三",
+            "hint": "示例"
+          }
+        ],
+        "rootLabel": "共同起点"
+      }
+    },
+    {
+      "id": "closing",
+      "type": "Focus",
+      "start": 10,
+      "end": 12,
+      "props": {
+        "headline": "回到你的问题",
+        "elements": [
+          {
+            "at": 10,
+            "text": "只看名字",
+            "hint": ""
+          },
+          {
+            "at": 11,
+            "text": "看路径和条件",
+            "hint": ""
+          }
+        ]
+      }
+    }
+  ]
+}

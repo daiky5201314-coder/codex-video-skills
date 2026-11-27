@@ -1,0 +1,17 @@
+{
+  "name": "示例主题(浅底扁平)",
+  "source": "examples/ 用的演示配色,不属于 references/palettes/ 色卡库",
+  "isDark": false,
+  "flat": true,
+  "bg": "#f5f1e8",
+  "fg": "rgba(24,28,34,.92)",
+  "fgDim": "rgba(24,28,34,.55)",
+  "fgFaint": "rgba(24,28,34,.10)",
+  "accent1": "#d1622a",
+  "accent2": "#2f7d5f",
+  "accent3": "#1f4d6b",
+  "card": "#ffffff",
+  "font": "\"Microsoft YaHei\", \"PingFang SC\", \"Noto Sans SC\", \"Source Han Sans SC\", sans-serif",
+  "danger": "#b8433f",
+  "illustrationAccents": ["#1f4d6b", "#2f7d5f", "#7fae8c", "#d1622a", "#e8a33d", "#f5f1e8"]
+}

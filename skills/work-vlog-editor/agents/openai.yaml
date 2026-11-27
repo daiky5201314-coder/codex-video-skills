@@ -1,0 +1,4 @@
+interface:
+  display_name: "工作日常 Vlog 剪辑师"
+  short_description: "把工作与活动素材剪成自然、有叙事的 Vlog"
+  default_prompt: "使用 $work-vlog-editor，把我的工作素材剪成一支 2～3 分钟 Vlog。"
