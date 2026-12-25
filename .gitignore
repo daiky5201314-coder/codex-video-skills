@@ -11,3 +11,4 @@ out/
 models/
 templates/knowledge-portrait/public/
 templates/knowledge-portrait/plan/
+/output/
